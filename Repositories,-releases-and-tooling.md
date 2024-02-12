@@ -41,3 +41,11 @@ Used plugins (where useful for module and beta):
 - ruff
 - VIM (personal preference)
 Additionally installed Docker, Dev containers, FIX JSON and a number of others, mostly relevant to the Smile and HA-Core development side.
+
+
+### Documentation
+
+Various web resources on the hardware and the serial protocol
+
+ - Plugwise Unleased, Maarten Damen (2010) [PDF](https://www.domoticaforum.eu/download/file.php?id=2214 )
+ - Plugwise, Ilche Georgievski (2017) [PDF](https://www.cs.rug.nl/~aiellom/pdf/6%20Plugwise.pdf)
